@@ -1,6 +1,6 @@
 ![Too The Moon](/public/weareback.jpg)
 
-# Shitcoin Swap
+# 🌈🦄💩 Shitcoin Swap
 
 The ultimate open-source asset trading platform
 
