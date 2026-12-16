@@ -6,7 +6,7 @@
 </script>
 
 <svelte:head>
-  <title>Shitcoin Swap</title>
+  <title>Shitcoin Swap is a trading platform for blockchain-tracked startup equity</title>
 </svelte:head>
 
 <header>
