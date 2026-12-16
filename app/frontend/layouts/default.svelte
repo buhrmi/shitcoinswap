@@ -1,17 +1,36 @@
 <script>
+  import "./default.css"
   const {
     children
   } = $props()
 </script>
 
+<svelte:head>
+  <title>Shitcoin Swap</title>
+</svelte:head>
+
 <header>
-  <h1>Shitcoin Swap</h1>
+  <img src="~/assets/icon.png" alt="Sup" class="h-16" />
+  <img src="~/assets/shitcoinswap.svg" alt="Sup" class="h-12" />
 </header>
 
-<main>
+<main class="">
   {@render children()}
 </main>
 
 <footer>
-  <p>&copy; 2024 Shitcoin Swap</p>
 </footer>
+
+<style>
+  header {
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  footer {
+    text-align: center;
+    margin-top: 2rem;
+  }
+</style>
