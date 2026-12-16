@@ -32,8 +32,8 @@ Rails.application.configure do
   config.active_storage.service = :local
 
   # Don't care if the mailer can't send.
-  config.action_mailer.raise_delivery_errors = false
-
+  # config.action_mailer.raise_delivery_errors = false
+  config.action_mailer.delivery_method = :letter_opener
   # Make template changes take effect immediately.
   config.action_mailer.perform_caching = false
 
@@ -54,6 +54,19 @@ Rails.application.configure do
 
   # Highlight code that enqueued background job in logs.
   config.active_job.verbose_enqueue_logs = true
+
+  # Replace the default in-process and non-durable queuing backend for Active Job.
+  # Solid Queue shares the primary database, so no connects_to override here.
+  config.active_job.queue_adapter = :solid_queue
+
+  # Solid Queue's own logger, and every job's Rails.logger, only reach
+  # log/development.log - which leaves the processes that are watched on their own
+  # stdout (the worker in Procfile.dev, bin/jobs) looking like they print nothing.
+  # Broadcast the log to the terminal as well.
+  # after_initialize, because Rails.logger is not the final logger before that.
+  config.after_initialize do
+    Rails.logger.broadcast_to(ActiveSupport::Logger.new($stdout))
+  end
 
   # Highlight code that triggered redirect in logs.
   config.action_dispatch.verbose_redirect_logs = true
