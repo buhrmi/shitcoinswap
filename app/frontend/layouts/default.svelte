@@ -6,7 +6,7 @@
 </script>
 
 <svelte:head>
-  <title>Shitcoin Swap is a trading platform for blockchain-tracked startup equity</title>
+  <title>Shitcoin Swap</title>
 </svelte:head>
 
 <header>
@@ -19,6 +19,21 @@
 </main>
 
 <footer>
+  <section>
+    <h4>Follow us</h4>     
+    <ul class="flex gap-2">
+      <li>
+        <a href="https://x.com/shitcoinswap" target="_blank" class="p-2 rounded hover:bg-gray-700">
+          <div class="i-arcticons:x-twitter"></div>
+        </a>
+      </li>
+      <li>
+        <a href="https://youtube.com/@shitcoinswap" target="_blank" class="p-2 rounded hover:bg-gray-700">
+          <div class="i-arcticons:youtube"></div>
+        </a>
+      </li>
+    </ul>
+  </section>
 </footer>
 
 <style>

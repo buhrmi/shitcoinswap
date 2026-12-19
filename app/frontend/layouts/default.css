@@ -6,23 +6,24 @@
   --border: #2a2f3a;
   --text: #f4f4f5;
   --text-muted: #a1a1aa;
-  --accent: #8b5cf6;
-  --accent-hover: #a78bfa;
+  --link: #468af7;
+  --link-hover: #79a5eb;
+  --padding: 1rem;
   background: var(--background);
   color: var(--text);
 }
 
 ::selection {
-  background: var(--accent);
+  background: var(--link);
   color: #ffffff;
 }
 
 a {
-  color: var(--accent-hover);
+  color: var(--link);
 }
 
 a:hover {
-  color: #c4b5fd;
+  color: var(--link-hover);
 }
 
 
@@ -36,4 +37,28 @@ h2 {
   font-size: 1.5rem;
   font-weight: 600;
   margin: 1rem 0;
+}
+
+section {
+  display: grid;
+  position: relative;
+  grid-template-columns: var(--padding) auto var(--padding);
+  align-content: start;
+  border-bottom: 1px solid var(--border);
+  > * {
+    grid-column: 2;
+  }
+  > *:first-child {
+    margin-top: var(--padding);
+  }
+  > *:last-child {
+    margin-bottom: var(--padding);
+  }
+  > .full {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
+  &:last-child {
+    border-bottom: none;
+  }
 }

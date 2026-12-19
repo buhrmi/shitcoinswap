@@ -1,9 +1,8 @@
 <section class="text-center">
   <h2>
-    Shitcoin Swap is an in-development trading platform for startup equity.
+    Building the future of financial degeneracy.
   </h2>
   <p>
-    Follow our progress on <a href="https://x.com/shitcoinswap" target="_blank">X</a>
-    and <a href="https://youtube.com/@shitcoinswap" target="_blank">YouTube</a>.
+    Get ready by holding the <a href="/$poop">$POOP token</a>.
   </p>
 </section>

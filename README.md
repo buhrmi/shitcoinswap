@@ -2,7 +2,7 @@
 
 # 🌈🦄💩 Shitcoin Swap
 
-The ultimate open-source asset trading platform
+We are building the future of financial degeneracy.
 
 ## Find us here
 
